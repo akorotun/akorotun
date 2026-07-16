@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Andriy 👋
 
-<!--
-**akorotun/akorotun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer specializing in PHP and Laravel.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Commercial experience in backend development
+- REST API development
+- Database design and optimization
+- Authentication and authorization
+- Background jobs and queues
+- Stripe integrations
+- Realtime communication and notifications
+- Docker-based development environments
+
+Most of my commercial development experience was gained in private company repositories.
+
+## Tech stack
+
+- PHP
+- Laravel
+- MySQL
+- Docker
+- Git
+- REST API
+- Vue.js
+- JavaScript
+
+## Current project
+
+I'm currently building **SimpleCV** — a Laravel application for creating and managing professional CVs.
