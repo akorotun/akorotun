@@ -28,4 +28,21 @@ Most of my commercial development experience was gained in private company repos
 
 ## Current project
 
-I'm currently building **SimpleCV** — a Laravel application for creating and managing professional CVs.
+I'm currently building **SimpleCV** - a Laravel application for creating and managing professional CVs.
+
+## Latest public project
+
+### Accommodation API - Technical Assignment
+
+Laravel REST API developed as a backend technical assignment.
+
+Key features:
+- asynchronous offer imports using queues
+- idempotent import processing
+- reservation API with concurrency-safe availability handling
+- MySQL indexing and query optimization
+- feature tests with a dedicated test database
+- Docker development environment
+- Postman collection and project documentation
+
+[View repository](https://github.com/akorotun/wtg-spain-test)
