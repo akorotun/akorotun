@@ -30,6 +30,8 @@ Most of my commercial development experience was gained in private company repos
 
 I'm currently building **SimpleCV** - a Laravel application for creating and managing professional CVs.
 
+🌐 [simple-cv.it-kor.win](https://simple-cv.it-kor.win/)
+
 ## Latest public project
 
 ### Accommodation API - Technical Assignment
